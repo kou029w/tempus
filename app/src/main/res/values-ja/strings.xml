@@ -60,7 +60,12 @@
     <string name="artist_bottom_sheet_play_next">次に再生</string>
     <string name="artist_bottom_sheet_add_to_queue">キューに追加</string>
     <string name="artist_bottom_sheet_add_to_playlist">プレイリストに追加</string>
+    <string name="artist_bottom_sheet_download_all">すべてダウンロード</string>
     <string name="artist_bottom_sheet_loading_tracks">トラックを読み込み中…</string>
+    <string name="artist_download_load_failed">アーティストのトラックを読み込めませんでした。接続を確認して、もう一度お試しください。</string>
+    <string name="artist_download_no_tracks">このアーティストのトラックが見つかりません</string>
+    <string name="artist_download_already_downloaded">このアーティストのトラックはすべてダウンロード済みか、ダウンロード待ちです</string>
+    <string name="artist_download_not_started">ダウンロードを開始できませんでした。もう一度お試しください。</string>
     <string name="artist_catalogue_title">アーティスト</string>
     <string name="artist_catalogue_title_expanded">アーティストを見る</string>
     <string name="artist_error_retrieving_radio">アーティストラジオの取得に失敗しました</string>
@@ -97,6 +102,7 @@
     <string name="connection_alert_dialog_summary">Wi-Fi以外の接続ではSubsonicサーバーへのアクセスが制限されています。このダイアログを表示させたくない場合は、アプリの設定で接続チェックを無効にしてください。</string>
     <string name="connection_alert_dialog_title">Wi-Fiに接続されていません</string>
     <string name="content_description_shuffle_button">シャッフル</string>
+    <string name="content_description_add_to_queue_button">キューに追加</string>
     <string name="content_description_more_options">その他のオプション</string>
     <string name="delete_download_storage_dialog_negative_button">キャンセル</string>
     <string name="delete_download_storage_dialog_positive_button">続行</string>
@@ -229,6 +235,8 @@
     <string name="home_option_reorganize">並べ替え</string>
     <string name="label_dot_separator" translatable="false">•</string>
     <string name="label_placeholder" translatable="false">--</string>
+    <string name="library_title_all_songs">すべての曲</string>
+    <string name="library_title_all_songs_open">このサーバーのすべての曲を表示</string>
     <string name="library_title_album">アルバム</string>
     <string name="library_title_album_see_all_button">すべて表示</string>
     <string name="library_title_artist">アーティスト</string>
@@ -270,6 +278,7 @@
     <string name="settings_search_hint">設定を検索</string>
     <string name="menu_settings_button">設定</string>
     <string name="menu_sort_artist">アーティスト</string>
+    <string name="menu_sort_album">アルバム</string>
     <string name="menu_sort_name">名前</string>
     <string name="menu_sort_random">ランダム</string>
     <string name="menu_sort_album_count">アルバム数</string>
@@ -584,8 +593,14 @@
     <string name="settings_sync_starred_albums_for_offline_use_title">お気に入りアルバムのオフライン向け同期</string>
     <string name="settings_sync_starred_tracks_for_offline_use_summary">有効にすると、お気に入りトラックがオフライン利用のためにダウンロードされます。</string>
     <string name="settings_sync_starred_tracks_for_offline_use_title">お気に入りトラックのオフライン向け同期</string>
+    <string name="settings_auto_download_played_tracks_title">再生したトラックを自動ダウンロード</string>
+    <string name="settings_auto_download_played_tracks_summary">再生した曲を、現在のストリーミング音質の設定で自動的に保存し、オフラインで再生できるようにします。余分なデータ通信を避けるため、ダウンロード音質の設定は適用されません。</string>
     <string name="settings_permissions">アプリの権限</string>
     <string name="settings_backups">バックアップ</string>
+    <string name="settings_export_title">設定をエクスポート</string>
+    <string name="settings_export_summary">設定をファイルに保存します。サーバーのログイン情報は含まれません。</string>
+    <string name="settings_import_title">設定をインポート</string>
+    <string name="settings_import_summary">エクスポートしたファイルから設定を復元します。</string>
     <string name="settings_exported">設定をエクスポートしました</string>
     <string name="settings_export_failed">設定ファイルを保存できませんでした</string>
     <string name="settings_imported">%d 件の設定をインポートしました</string>
@@ -673,6 +688,9 @@
     <string name="song_bottom_sheet_undo">元に戻す</string>
     <string name="song_bottom_sheet_undo_failure">曲を元に戻せませんでした</string>
     <string name="song_bottom_sheet_share">共有</string>
+    <string name="song_list_page_added_to_queue">キューに追加しました</string>
+    <string name="song_list_page_all">すべての曲</string>
+    <string name="song_list_page_all_empty">曲が見つかりません。空の検索ですべての曲を一覧表示する機能に、サーバーが対応していない可能性があります。</string>
     <string name="song_list_page_downloaded">ダウンロード済み</string>
     <string name="song_list_page_most_played">よく再生するトラック</string>
     <string name="song_list_page_recently_added">最近追加されたトラック</string>
@@ -745,6 +763,9 @@
     <plurals name="songs_download_started">
         <item quantity="other">%d 曲をダウンロード中</item>
     </plurals>
+    <plurals name="artist_download_waiting_for_network">
+        <item quantity="other">%d 曲をダウンロード待ちに追加しました。オンラインに戻るとダウンロードします。</item>
+    </plurals>
     <string name="equalizer_fragment_title">イコライザー</string>
     <string name="equalizer_reset">リセット</string>
     <string name="equalizer_enable">有効にする</string>
@@ -773,6 +794,7 @@
     <string name="search_all_songs_loading">すべての曲を取得中...</string>
     <string name="search_all_songs">%1$s のすべての曲</string>
     <string name="search_all_songs_play">%1$s を再生</string>
+    <string name="nav_drawer_all_songs">すべての曲</string>
     <string name="nav_drawer_index">索引</string>
     <string name="sleep_timer_dialog_title">スリープタイマー</string>
     <string name="sleep_timer_dialog_active_message">タイマー作動中 — 残り %1$s</string>
@@ -880,6 +902,26 @@
     <string name="la_perms_access_local_network_description">同じLAN上にある他のデバイスにアクセスするために必要です。</string>
     <string name="la_perms_nearby_devices_title">付近のデバイス</string>
     <string name="la_perms_nearby_devices_description">UPnPやChromecastで他のデバイスを検出するために必要です。</string>
+    <string name="menu_add_shortcut">アプリのショートカットに追加</string>
+    <string name="menu_remove_shortcut">アプリのショートカットから削除</string>
+    <string name="shortcut_replace_title">アプリのショートカットがいっぱいです。置き換える項目:</string>
+    <string name="settings_shortcuts_manage">追加したアプリのショートカット</string>
+    <string name="settings_shortcuts_manage_empty">まだありません。プレイリストやアルバムのメニューから追加できます。</string>
+    <string name="shortcut_manage_save">保存</string>
+    <string name="shortcut_type_playlist">プレイリスト</string>
+    <string name="shortcut_type_album">アルバム</string>
+    <string name="shortcut_move">移動</string>
+    <string name="shortcut_remove">削除</string>
+    <string name="settings_shortcuts_recent_playlists">最近再生したプレイリストをアプリのショートカットに表示</string>
+    <string name="settings_shortcuts_recent_playlists_summary">アプリのアイコンを長押しすると、追加したプレイリストやアルバムに続けて、最近再生したプレイリストを表示します。</string>
+    <string name="settings_shortcuts_play_mode">アプリのショートカットを使ったときの動作</string>
+    <string name="settings_shortcuts_play_mode_open">プレイリストやアルバムを開くだけ</string>
+    <string name="settings_shortcuts_play_mode_play">最初から再生</string>
+    <string name="settings_shortcuts_play_mode_shuffle">シャッフル再生</string>
+    <string name="settings_shortcuts_play_mode_ask">毎回確認</string>
+    <string name="shortcut_ask_open">開く</string>
+    <string name="shortcut_ask_play">再生</string>
+    <string name="shortcut_ask_shuffle">シャッフル</string>
     <string name="la_backups_section_manual_title">手動バックアップ</string>
     <string name="la_backups_section_manual_description">アプリの設定をファイルにエクスポートするか、以前のバックアップからインポートします。ログイン情報は含まれません。</string>
     <string name="la_backups_section_manual_button_export">エクスポート</string>
